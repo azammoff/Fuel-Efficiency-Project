@@ -26,26 +26,10 @@ python -m pip install -r requirements.txt
 .venv/bin/jupyter-execute --inplace CSS330_Hybrid_Fuel_Efficiency.ipynb
 ```
 
-On Windows, activate the environment with `.venv\Scripts\activate` and run `.venv\Scripts\jupyter-execute.exe --inplace CSS330_Hybrid_Fuel_Efficiency.ipynb`. In a local notebook editor such as VS Code or Jupyter, select the project's `.venv` as the Python kernel before running all cells. In Deepnote, open the notebook and choose **Restart Kernel and Run All**. The notebook runs against the bundled snapshots. Its input audit records each file's hash.
-
-Run the notebook to generate the calculation and audit tables in `results/`. The Power BI project already contains its dashboard data.
-
-## Run the dashboard demo
-
-Open the PBIP in a current version of Power BI Desktop on Windows and select **Home > Refresh**. The ratings are embedded, so refresh needs no CSV path or account credentials. Keep the report and semantic model folders beside the PBIP. To submit a single dashboard file, use **File > Save As** and choose PBIX. [Microsoft’s Power BI project instructions](https://learn.microsoft.com/en-us/power-bi/developer/projects/projects-overview)
-
 1. On **Overview**, keep the vehicle filters clear. With **Combined** selected, expect 2.89 L/100 km, 34.4%, 62 groups and 13 families.
 2. Switch **Drive cycle** to **City** and **Highway**. Expect 3.91 and 1.59 L/100 km. The all-cycle chart retains all three ratings.
 3. Hover over a model year to see its sample count. On **Vehicle detail**, select the 2024 Toyota Corolla Cross and inspect the AWD row.
 4. To embed fresh notebook output, close Power BI Desktop, run `python powerbi/update_dashboard.py`, then reopen and refresh.
-
-## How earlier assignments shaped the work
-
-| Earlier work | Applied here |
-|---|---|
-| Lab 8, from messy data to a Seaborn story | Load the CSVs directly, inspect and clean the data in short pandas cells, use `melt()` for the drive cycles, and write an answer below each analysis. |
-| Assignment 12, USD/KZT diagnostics | Check what the data can support before interpreting a plot. The model-year chart shows counts because the matched vehicles change from year to year. |
-| Earlier CSS 330 dinosaur project | Show how the unit of comparison changes the conclusion, check sensitivity, and use a short dashboard demo in the defense. |
 
 ## Sources and licenses
 
