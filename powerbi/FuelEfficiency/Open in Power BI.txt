@@ -1,0 +1,27 @@
+How much fuel do conventional hybrids save?
+
+1. Open FuelEfficiency.pbip in a current Power BI Desktop installation on Windows.
+2. Select Home > Refresh to load the embedded data into the model cache.
+3. Explore Overview and Vehicle detail. The four slicers are synced across both pages.
+4. To export a single dashboard file, choose File > Save As > Power BI Desktop (*.pbix).
+
+With the vehicle filters clear, the Combined cards should show 2.89 L/100 km,
+34.4%, 62 matched groups and 13 families. City should show 3.91 L/100 km and
+Highway should show 1.59. The cycle comparison keeps all three cycles visible.
+Hover over a year to see how many groups contributed to that year's median.
+
+On Vehicle detail, select Toyota Corolla Cross and the 2024 model year to
+inspect the AWD group. Clear the selections before going back to the overview.
+
+The ratings are embedded. No local CSV connection or credentials are needed
+for refresh. If you rerun the notebook and want to rebuild the embedded table,
+close Power BI Desktop, run python powerbi/update_dashboard.py from the project
+root, then reopen and refresh the project.
+
+Sources
+
+U.S. EPA/DOE Fuel Economy Data
+https://www.fueleconomy.gov/feg/download.shtml
+
+Natural Resources Canada 2015–2024 Fuel Consumption Ratings
+https://open.canada.ca/data/dataset/98f1a129-f628-4ce4-b24d-6f16bf24dd64/resource/c98b9dc8-b23f-4cd8-8b19-e892da1e4688

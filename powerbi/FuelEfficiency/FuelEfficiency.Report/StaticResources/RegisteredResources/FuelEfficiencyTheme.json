@@ -1,0 +1,38 @@
+{
+  "name": "FuelEfficiencyTheme.json",
+  "dataColors": [
+    "#765680",
+    "#087C68",
+    "#46706C",
+    "#B17B34",
+    "#6E6277"
+  ],
+  "background": "#F1F6F4",
+  "foreground": "#183530",
+  "tableAccent": "#087C68",
+  "good": "#087C68",
+  "neutral": "#B17B34",
+  "bad": "#A64248",
+  "textClasses": {
+    "title": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 13,
+      "color": "#183530"
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "fontSize": 11,
+      "color": "#49635E"
+    },
+    "callout": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 29,
+      "color": "#183530"
+    },
+    "header": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 11,
+      "color": "#183530"
+    }
+  }
+}

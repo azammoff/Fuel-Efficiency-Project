@@ -1,0 +1,12 @@
+catalog,step,rows_before,rows_after,rows_removed
+United States,Keep model years in scope,50744,13010,37734
+United States,Keep shortlisted model families and variants,13010,764,12246
+United States,Keep automatic variants with valid ratings and engine data,764,723,41
+Canada,Keep model years in scope,10060,10060,0
+Canada,Keep shortlisted model families and variants,10060,584,9476
+Canada,Keep automatic variants with valid ratings and engine data,584,546,38
+United States,Keep conventional hybrids and gasoline rows with known drive,723,715,8
+Canada,Keep regular or premium gasoline ratings,546,543,3
+Canada,Require one compatible EPA powertrain and drive combination,543,375,168
+United States,Remove repeated configurations with identical ratings,715,713,2
+Canada,Remove repeated configurations with identical ratings,375,375,0

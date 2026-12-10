@@ -1,0 +1,363 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "4e2fad6f3510b4170b67",
+  "position": {
+    "x": 512,
+    "y": 223,
+    "z": 7000,
+    "tabOrder": 7000,
+    "width": 886,
+    "height": 599
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Each comparison group'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "13L"
+                }
+              }
+            },
+            "bold": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "fontColor": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#183530'"
+                    }
+                  }
+                }
+              }
+            },
+            "alignment": {
+              "expr": {
+                "Literal": {
+                  "Value": "'left'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "background": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#FFFFFF'"
+                    }
+                  }
+                }
+              }
+            },
+            "transparency": {
+              "expr": {
+                "Literal": {
+                  "Value": "0L"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "border": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "color": {
+              "solid": {
+                "color": {
+                  "expr": {
+                    "Literal": {
+                      "Value": "'#D9E5E0'"
+                    }
+                  }
+                }
+              }
+            },
+            "radius": {
+              "expr": {
+                "Literal": {
+                  "Value": "10L"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Vehicle comparisons"
+                    }
+                  },
+                  "Property": "Vehicle family"
+                }
+              },
+              "queryRef": "Vehicle comparisons.Vehicle family",
+              "nativeQueryRef": "Vehicle family"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Vehicle comparisons"
+                    }
+                  },
+                  "Property": "Model year"
+                }
+              },
+              "queryRef": "Vehicle comparisons.Model year",
+              "nativeQueryRef": "Model year"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Vehicle comparisons"
+                    }
+                  },
+                  "Property": "Drivetrain"
+                }
+              },
+              "queryRef": "Vehicle comparisons.Drivetrain",
+              "nativeQueryRef": "Drivetrain"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Vehicle comparisons"
+                    }
+                  },
+                  "Property": "Gasoline"
+                }
+              },
+              "queryRef": "Vehicle comparisons.Gasoline",
+              "nativeQueryRef": "Gasoline L/100 km",
+              "displayName": "Gasoline L/100 km"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Vehicle comparisons"
+                    }
+                  },
+                  "Property": "Hybrid"
+                }
+              },
+              "queryRef": "Vehicle comparisons.Hybrid",
+              "nativeQueryRef": "Hybrid L/100 km",
+              "displayName": "Hybrid L/100 km"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Vehicle comparisons"
+                    }
+                  },
+                  "Property": "Median fuel saved"
+                }
+              },
+              "queryRef": "Vehicle comparisons.Median fuel saved",
+              "nativeQueryRef": "Saved L/100 km",
+              "displayName": "Saved L/100 km"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Vehicle comparisons"
+                    }
+                  },
+                  "Property": "Median reduction"
+                }
+              },
+              "queryRef": "Vehicle comparisons.Median reduction",
+              "nativeQueryRef": "Saved %",
+              "displayName": "Saved %"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "Vehicle comparisons"
+                  }
+                },
+                "Property": "Median fuel saved"
+              }
+            },
+            "direction": "Descending"
+          }
+        ]
+      }
+    },
+    "objects": {
+      "columnWidth": [
+        {
+          "selector": {
+            "metadata": "Vehicle comparisons.Vehicle family"
+          },
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "175D"
+                }
+              }
+            }
+          }
+        },
+        {
+          "selector": {
+            "metadata": "Vehicle comparisons.Model year"
+          },
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "95D"
+                }
+              }
+            }
+          }
+        },
+        {
+          "selector": {
+            "metadata": "Vehicle comparisons.Drivetrain"
+          },
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "92D"
+                }
+              }
+            }
+          }
+        },
+        {
+          "selector": {
+            "metadata": "Vehicle comparisons.Gasoline"
+          },
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "129D"
+                }
+              }
+            }
+          }
+        },
+        {
+          "selector": {
+            "metadata": "Vehicle comparisons.Hybrid"
+          },
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "119D"
+                }
+              }
+            }
+          }
+        },
+        {
+          "selector": {
+            "metadata": "Vehicle comparisons.Median fuel saved"
+          },
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "113D"
+                }
+              }
+            }
+          }
+        },
+        {
+          "selector": {
+            "metadata": "Vehicle comparisons.Median reduction"
+          },
+          "properties": {
+            "value": {
+              "expr": {
+                "Literal": {
+                  "Value": "84D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  },
+  "filterConfig": {
+    "filters": []
+  }
+}

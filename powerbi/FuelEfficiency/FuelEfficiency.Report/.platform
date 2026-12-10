@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "FuelEfficiency"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "36c1c4f6-5de8-43cd-9ba3-80eb355e8455"
+  }
+}
